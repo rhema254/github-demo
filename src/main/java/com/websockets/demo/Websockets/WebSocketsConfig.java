@@ -13,7 +13,7 @@ public class WebSocketsConfig implements WebSocketMessageBrokerConfigurer {
     public void configureMessageBroker(MessageBrokerRegistry registry) {
         registry.enableSimpleBroker("/topic");
         registry.setApplicationDestinationPrefixes("/app");
-        registry.setUserDestinationPrefix("/user");
+        registry.setUserDestinationPrefix("/powerlearnProject");
     }
     @Override
     public void registerStompEndpoints(StompEndpointRegistry registry) {
